@@ -7,6 +7,5 @@ def shuffleArray(arr, n):
 
 
 arr = list(map(int, input("Enter Enters:").split(",")))
-
 n = len(arr) // 2
 print(shuffleArray(arr, n))
